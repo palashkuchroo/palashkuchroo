@@ -59,14 +59,14 @@ I'm currently exploring the intersection of **AI/ML, Robotics, Embedded Systems,
 
 ## 📌 Featured Projects
 
-> 🚧 Projects are being actively developed and documented.
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| 🌐 Weblyy | Turns a small business website into an AI-ready one: site scan, new website, customer assistant, lead capture | Next.js, JavaScript, Upstash | [Live](https://weblyy.vercel.app) · [Code](https://github.com/palashkuchroo/Weblyy-1.0) |
+| 📈 IPO Radar | Live tracker for Indian IPOs with GMP, subscription, allotment chances and charts, updated 5 times a day | HTML, CSS, JavaScript, GitHub Actions | [Live](https://ipo-radar-india.vercel.app) · [Code](https://github.com/palashkuchroo/ipo-radar) |
+| 🛏️ Sleep Pod Site | 4-page information website for a Japanese-style sleeping pod, with market research on pod startups in India | HTML, CSS, JavaScript | [Live](https://palashkuchroo.github.io/sleep-pod-site/) · [Code](https://github.com/palashkuchroo/sleep-pod-site) |
+| 🔥 FireWatch | Screens NASA FIRMS fire hotspots against mapped industry and ranks them for district safety teams | Python, JavaScript | [Live](https://palashkuchroo.github.io/firewatch/) · [Code](https://github.com/palashkuchroo/firewatch) |
 
-| Project | Description | Technologies |
-|---|---|---|
-| 🤖 AI/ML Project | Coming soon | Python • ML |
-| 🌐 Web Application | Coming soon | Web Technologies |
-| 🔌 Electronics / IoT | Coming soon | Arduino • Embedded |
-| 🦾 Physical AI Project | Coming soon | AI • Robotics • ROS 2 |
+More on my portfolio: [palashkuchroo.github.io](https://palashkuchroo.github.io)
 
 ---
 
