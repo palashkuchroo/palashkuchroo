@@ -70,6 +70,24 @@ More on my portfolio: [palashkuchroo.github.io](https://palashkuchroo.github.io)
 
 ---
 
+## 🔓 Open Source
+
+9 merged pull requests in 5 projects. Contributor in **Winter of Code Social 2026**.
+
+| Project | What I changed | Pull request |
+|---|---|---|
+| [Integra.AI](https://github.com/srnsksyp/integra-ai) | A meeting keeps running when one participant leaves | [#140](https://github.com/srnsksyp/integra-ai/pull/140) |
+| [Integra.AI](https://github.com/srnsksyp/integra-ai) | Size and time limits on transcript downloads | [#236](https://github.com/srnsksyp/integra-ai/pull/236) |
+| [Integra.AI](https://github.com/srnsksyp/integra-ai) | Reject reversed date ranges in the meeting filter | [#235](https://github.com/srnsksyp/integra-ai/pull/235) |
+| [Integra.AI](https://github.com/srnsksyp/integra-ai) | Fix the PostCSS config that stopped the build | [#184](https://github.com/srnsksyp/integra-ai/pull/184) |
+| [Integra.AI](https://github.com/srnsksyp/integra-ai) | Testing guide for contributors | [#143](https://github.com/srnsksyp/integra-ai/pull/143) |
+| [Murmury](https://github.com/GianlucaBave/murmury) | Read saved web pages as call material | [#225](https://github.com/GianlucaBave/murmury/pull/225) |
+| [ColdGuard](https://github.com/Santhosh-zeta/ColdGuard) | Regression tests for every bundled vaccine temperature scenario | [#165](https://github.com/Santhosh-zeta/ColdGuard/pull/165) |
+| [Traccia](https://github.com/traccia-ai/traccia-py) | Unicode normalisation option for the text scorers | [#81](https://github.com/traccia-ai/traccia-py/pull/81) |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Clear 400 error for an empty or wrong contact request | [#4487](https://github.com/Priyanshu-byte-coder/devtrack/pull/4487) |
+
+---
+
 ## 🌱 Currently Learning
 
 - Machine Learning & Deep Learning
